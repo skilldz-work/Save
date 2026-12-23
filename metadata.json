@@ -1,0 +1,6 @@
+{
+  "name": "مفكّرتي",
+  "description": "منصة ويب عربية لحفظ الملاحظات والمعلومات محلياً على جهازك، مستوحاة من تطبيق الملاحظات على الهواتف الذكية بوضع فاتح ولمسات زرقاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
